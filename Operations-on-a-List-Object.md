@@ -2,7 +2,7 @@
 
 myString="String1 String2 String3 String4"
 
-myString.split('<separator>')
+myString.split('{separator}')
 
 e.g. separator for myString is ' ', therefore we would do 
 
